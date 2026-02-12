@@ -1,0 +1,61 @@
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  padding: 20px;
+  width: 320px;
+  border-radius: 15px;
+
+  background: linear-gradient(135deg, #fdbdff, #f6d6ff);
+
+  font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+
+  box-shadow: 0 10px 30px rgba(146, 103, 128, 0.3);
+  border-style: double;
+} 
+
+.input {
+  width: 93.5%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  width: 100%;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+.app {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+
+.app::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 143, 143, 0.45);
+  z-index: -1;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+
+  background-image: url("https://drive.google.com/file/d/1dyRJx7idmcWuH07HoIQ4ut7XfRz5XAZN/view?usp=sharing");
+  background-size: cover;       /* makes image fill screen */
+  background-position: center;  /* center image */
+  background-repeat: no-repeat;
+}
